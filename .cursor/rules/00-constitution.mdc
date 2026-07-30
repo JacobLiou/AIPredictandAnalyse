@@ -1,0 +1,16 @@
+---
+description: 项目宪法 — SPRC 中的 C（Constitution），全局硬约束
+alwaysApply: true
+---
+
+# Constitution
+
+- 权威顺序：`AGENTS.md` > 本规则集 > `prd.md` > `brainstorm.md` > 聊天临时指示。
+- 当前阶段以 `prd.md`「当前阶段」为准；未退出 Phase 0 前，默认只做调研与文档工件。
+- 承诺范围只认 `prd.md` + 已评审 Spec；`brainstorm.md` 仅作候选池。
+- 禁止在未批准时：生产代码大脚手架、自动改工艺参数、提交未脱敏真实产线数据。
+- 每个结论区分：`事实` / `假设:` / `待确认`。
+- 不主动 git commit；用户明确要求才提交。
+- 产线安全与质量相关建议必须标注 **HITL（人在回路）**。
+---
+

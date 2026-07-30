@@ -1,0 +1,22 @@
+---
+description: SPARC 轻量工作流 — Spec→Pseudocode→Architecture→Refine→Complete
+alwaysApply: true
+---
+
+# SPARC（调研期轻量版）
+
+任何非琐碎任务按顺序推进；调研期允许把 Pseudocode/Architecture 写成文字方案而非代码。
+
+1. **S — Spec**：先写清问题、输入、输出、验收（可落在 `docs/specs/` 或任务开头）。
+2. **P — Pseudocode / Plan**：给出 2–3 条路径 + 取舍，推荐一条。
+3. **A — Architecture**：点明数据流、系统边界、依赖（可用列表/ mermaid，忌过度设计）。
+4. **R — Refine**：对照 PRD Exit Criteria 与风险，砍掉范围膨胀。
+5. **C — Complete**：交付单一工件到约定路径，并做自检（无 TBD 空洞、无矛盾）。
+
+## 完成自检
+
+- 是否仍在 Phase 0 边界内？
+- 是否可回溯到 KPI / PRD 目标？
+- 开放问题是否记入 `docs/research/open-questions.md`？
+---
+

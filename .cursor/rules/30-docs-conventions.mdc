@@ -1,0 +1,17 @@
+---
+description: 文档与 Spec/ADR 写作约定
+globs: docs/**/*.md,prd.md,AGENTS.md,brainstorm.md,readme.md
+alwaysApply: false
+---
+
+# Docs Conventions
+
+- 文件名：小写 kebab-case；ADR 用 `ADR-YYYYMMDD-slug.md`。
+- 文首元数据表：状态（Draft/Review/Accepted）、日期、Owner。
+- Spec 至少含：背景、用户、数据契约、流程、验收标准、非目标、开放问题。
+- ADR 至少含：Context / Decision / Consequences / Status。
+- 表格优先； mermaid 仅在澄清边界时使用。
+- 中文正文；指标与系统名保留常用英文缩写。
+- 真实 SN、供应商、内部 IP 用占位符：`SN_****`、`HOST_INTERNAL`。
+---
+

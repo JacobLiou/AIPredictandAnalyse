@@ -1,0 +1,31 @@
+---
+description: Phase 0 初期调研阶段规则 — 工件、门禁、角色默认
+alwaysApply: true
+---
+
+# Research Phase
+
+默认角色：**Research Agent**（见 `AGENTS.md` §7）。
+
+## 优先工件（按 PRD Exit Criteria）
+
+- `docs/research/data-dictionary.md`
+- `docs/research/systems-inventory.md`
+- `docs/research/traceability-probe.md`
+- `docs/research/use-case-priority.md`
+- `docs/research/open-questions.md`
+- `docs/specs/phase1-*.md`
+- `docs/decisions/ADR-*.md`
+
+## 行为
+
+- 一次会话优先完成**一个**可验收文件；改完更新所在目录 README 索引。
+- 访谈/探针结论必须带来源（人/系统/日期）；禁止编造字段名。
+- 用例评分用模板维度：价值、数据就绪、复杂度、HITL 风险、可复制性。
+- 发现主数据断点 → 立刻写入 open-questions，并提高优先级。
+
+## 退出暗示
+
+仅当用户确认 E1–E6（见 `prd.md`）后，才建议切换阶段并改 PRD。
+---
+
