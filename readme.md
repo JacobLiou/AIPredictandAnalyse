@@ -14,6 +14,8 @@
 | [`prd.md`](./prd.md) | 阶段 PRD 与退出标准 |
 | [`docs/harness.md`](./docs/harness.md) | SPRC / 门禁说明 |
 | [`brainstorm.md`](./brainstorm.md) | 战略脑暴（候选，非承诺范围） |
+| [`AI Imagine.md`](./AI%20Imagine.md) | 更发散的 AI 行业/项目/案例想象地图 |
+| [`design.md`](./design.md) | 技术方案（选型、架构图、关键决策） |
 | [`.cursor/rules/`](./.cursor/rules/) | Constitution · SPARC · Research · Docs · Safety |
 
 调研工件：[`docs/research/`](./docs/research/) · Spec：[`docs/specs/`](./docs/specs/) · 决策：[`docs/decisions/`](./docs/decisions/)
