@@ -37,3 +37,23 @@
 1. **预测（Predict）**
 2. **诊断（Diagnose）**
 3. **优化（Optimize）**
+
+---
+
+## 最小 Demo（src）
+
+当前仓库已提供一个 Python-first 的离线 demo（synthetic 数据），用于验证：
+
+1. ETL 到统一数据模型（`fact_quality_trace`）
+2. 数据质量规则检查
+3. 失败预测模型训练与可解释输出
+4. HITL 约束下的报告生成
+
+运行方式：
+
+```bash
+python -m pip install -r requirements-demo.txt
+python src/run_demo.py
+```
+
+输出目录：`src/outputs/`

@@ -1,0 +1,18 @@
+{
+  "key_completeness": 1.0,
+  "duplicate_rate": 0.0,
+  "time_violation_rate": 0.0,
+  "code_mapping_ok_rate": 1.0,
+  "thresholds": {
+    "key_completeness_min": 0.99,
+    "duplicate_rate_max": 0.005,
+    "time_violation_rate_max": 0.01,
+    "code_mapping_ok_rate_min": 1.0
+  },
+  "pass": {
+    "key_completeness": true,
+    "duplicate_rate": true,
+    "time_violation_rate": true,
+    "code_mapping_ok_rate": true
+  }
+}

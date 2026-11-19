@@ -1,0 +1,7 @@
+{
+  "roc_auc": 0.6429659725749111,
+  "pr_auc": 0.7127768813875917,
+  "recall_at_high_risk": 0.24022346368715083,
+  "high_risk_threshold": 0.710027773232487,
+  "sample_size_test": 300
+}
